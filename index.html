@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qanoon Rahnuma – Legal Awareness &amp; Remedies Portal</title>
+<meta name="claude:search" content="Qanoon Rahnuma is a legal awareness website for ordinary people in Pakistan, made by the Department of Law, Islamia University Bahawalpur, Bahawalnagar Campus. Type your problem in English, Urdu, Punjabi or Roman Urdu and get the law, step-by-step procedure and punishments for FIR, cyber crime, harassment, domestic violence and fundamental rights. It has a 3D scales-of-justice front page in green and gold with a language switch.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Fraunces:wght@600;800&family=Hind:wght@400;600&display=swap">
+<style>
+:root{--bg:#f6f8f4;--fg:#14281d;--card:rgba(255,255,255,.78);--g:#0b5d3b;--gold:#b8901f;--line:rgba(11,93,59,.2);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07150e;--fg:#eaf3ec;--card:rgba(20,45,32,.72);--g:#3fbf85;--gold:#e0b64a;--line:rgba(224,182,74,.25)}}
+:root[data-theme="dark"]{--bg:#07150e;--fg:#eaf3ec;--card:rgba(20,45,32,.72);--g:#3fbf85;--gold:#e0b64a;--line:rgba(224,182,74,.25)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Hind,"Noto Nastaliq Urdu",system-ui,sans-serif}
+[dir=rtl] body,body[dir=rtl]{font-family:"Noto Nastaliq Urdu",Hind,serif;line-height:2.1}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+body[dir=rtl] h1,body[dir=rtl] h2,body[dir=rtl] h3{font-family:"Noto Nastaliq Urdu",serif;line-height:1.9}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:.5rem;justify-content:space-between;align-items:center;padding:calc(.5rem + env(safe-area-inset-top,0px)) 1rem .5rem;background:var(--card);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar b{font-family:Fraunces,serif;color:var(--g)}
+.sw button,.tg{border:1px solid var(--g);background:transparent;color:var(--fg);padding:.25rem .7rem;border-radius:99px;margin:0 2px;font-size:15px}
+.sw button.on{background:var(--g);color:#fff}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 70% 40%,rgba(184,144,31,.25),transparent 60%),linear-gradient(160deg,#06351f,#0b5d3b 55%,#06251a);color:#fff}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+.hc{position:relative;z-index:2;max-width:620px;padding:6rem 1.2rem 3rem;margin-inline-start:min(6vw,5rem)}
+.hc h1{font-size:clamp(2.2rem,6vw,4rem);margin:.2em 0}
+.dept{color:#f0d27a;font-weight:600}
+.team{font-size:15px;opacity:.92;margin-top:1rem;border-inline-start:3px solid var(--gold);padding-inline-start:.8rem}
+.btn{display:inline-block;border:0;border-radius:12px;padding:.8rem 1.4rem;margin:.4rem .4rem .4rem 0;font-weight:600;background:var(--gold);color:#1b1500}
+.btn.alt{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+main{max-width:980px;margin:0 auto;padding:2rem 1.1rem 4rem}
+.box{display:flex;gap:.5rem;margin:1rem 0}
+.box input{flex:1;font:inherit;padding:1rem;border-radius:14px;border:2px solid var(--g);background:var(--card);color:var(--fg);min-width:0}
+.box .btn{margin:0;background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem;backdrop-filter:blur(10px)}
+.cat{cursor:pointer;text-align:start;color:var(--fg);font-size:19px;transition:transform .2s,border-color .2s}
+.cat:hover{transform:translateY(-4px) rotateX(6deg);border-color:var(--gold)}
+.cat small{display:block;opacity:.7;font-size:14px}
+.issue{margin:1rem 0}
+.issue h3{color:var(--g)}
+details{border-top:1px solid var(--line);padding:.6rem 0}
+summary{font-weight:600;cursor:pointer}
+.st{list-style:none;padding:0;margin:.6rem 0;border-inline-start:3px solid var(--g)}
+.st li{padding:.4rem .8rem;display:flex;gap:.6rem;align-items:flex-start}
+.st input{width:22px;height:22px;margin-top:.45rem;accent-color:var(--g);flex:none}
+.st li.d span{opacity:.55;text-decoration:line-through}
+.pg{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.pg i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.fab{position:fixed;bottom:calc(1rem + env(safe-area-inset-bottom,0px));inset-inline-end:1rem;z-index:30;background:#c0262d;color:#fff;border:0;border-radius:99px;padding:.8rem 1.2rem;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+#em{position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom,0px));inset-inline-end:1rem;z-index:30;display:none;width:min(320px,calc(100vw - 2rem))}
+#em a{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--line);color:var(--g);font-weight:700;text-decoration:none}
+footer{padding:2rem 1.2rem 5rem;text-align:center;font-size:15px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (max-width:700px){.hc{margin:0;padding-top:12rem}}
+</style>
+</head>
+<body>
+<div class="bar"><b>Qanoon Rahnuma</b><span class="sw" id="sw"></span><button class="tg" id="th" aria-label="Light or dark mode">◐</button></div>
+
+<section class="hero">
+<canvas id="cv" aria-hidden="true"></canvas>
+<div class="hc">
+<p class="dept" data-i="dept"></p>
+<h1 data-i="tag"></h1>
+<p>Qanoon Rahnuma – Legal Awareness &amp; Remedies Portal</p>
+<a class="btn" href="#find" data-i="explain"></a><a class="btn alt" href="#" id="eb" data-i="emerg"></a>
+<div class="team"><div><span data-i="hod"></span>: Prof. Umer Lakhwara</div><div data-i="team"></div>Ali Raza · Ibrar Ahmed · M. Danyal · Areeba Yousaf · Saman Kosur · Kawish Shukran</div>
+</div>
+</section>
+
+<main>
+<h2 id="find" data-i="explain"></h2>
+<div class="box"><input id="q" type="search" data-ph="ph" aria-label="Describe your problem"><button class="btn" id="go" data-i="go"></button></div>
+<div id="res"></div>
+<h2 data-i="cats"></h2>
+<div class="grid" id="cats"></div>
+</main>
+
+<button class="fab" id="fab" data-i="emerg"></button>
+<div class="card" id="em"></div>
+<footer><p data-i="disc"></p><p data-i="dept"></p><p>Ali Raza · Ibrar Ahmed · M. Danyal · Areeba Yousaf · Saman Kosur · Kawish Shukran</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const T={
+en:{dept:"Department of Law, Islamia University Bahawalpur, Bahawalnagar Campus",tag:"Know Your Rights. Know Your Remedies.",hod:"Head of Department",team:"Project team",explain:"Explain my problem",emerg:"Emergency help",ph:"Write your problem in your own words…",go:"Search",cats:"Areas of law",steps:"Step-by-step procedure",law:"Law that applies",pun:"Punishment and fine",none:"No match found. Please choose one of the areas below.",disc:"For awareness only. This is not a substitute for a lawyer’s advice. Check all sections against the official bare acts [verify].",soon:"Coming soon",hel:"Emergency numbers",done:"done"},
+ur:{dept:"شعبۂ قانون، اسلامیہ یونیورسٹی بہاولپور، بہاولنگر کیمپس",tag:"اپنے حقوق جانیں۔ اپنے قانونی راستے جانیں۔",hod:"صدرِ شعبہ",team:"پراجیکٹ ٹیم",explain:"میرا مسئلہ بتائیں",emerg:"ہنگامی مدد",ph:"اپنا مسئلہ اپنے الفاظ میں لکھیں…",go:"تلاش",cats:"قانون کے شعبے",steps:"مرحلہ وار طریقہ",law:"متعلقہ قانون",pun:"سزا اور جرمانہ",none:"کوئی نتیجہ نہیں ملا۔ نیچے دیے گئے شعبوں میں سے منتخب کریں۔",disc:"یہ صرف آگاہی کے لیے ہے، وکیل کے مشورے کا متبادل نہیں۔ تمام دفعات سرکاری ایکٹ سے تصدیق کریں [verify]۔",soon:"جلد شامل ہوگا",hel:"ہنگامی نمبر",done:"مکمل"},
+pa:{dept:"شعبۂ قانون، اسلامیہ یونیورسٹی بہاولپور، بہاولنگر کیمپس",tag:"آپنے حق جانو۔ آپنے قانونی راہ جانو۔",hod:"صدرِ شعبہ",team:"پراجیکٹ ٹیم",explain:"میرا مسئلہ دسو",emerg:"ایمرجنسی مدد",ph:"آپنا مسئلہ آپنے لفظاں وچ لکھو…",go:"لبھو",cats:"قانون دے حصے",steps:"قدم بہ قدم طریقہ",law:"لاگو ہون والا قانون",pun:"سزا تے جرمانہ",none:"کجھ نئیں لبھیا۔ تھلے دتے حصیاں وچوں چنو۔",disc:"ایہہ صرف آگاہی لئی اے، وکیل دے مشورے دی تھاں نئیں۔ ساریاں دفعات سرکاری ایکٹ نال پرکھو [verify]۔",soon:"جلدی شامل ہووے گا",hel:"ایمرجنسی نمبر",done:"مکمل"}};
+const CATS={rights:["Fundamental Rights","بنیادی حقوق","بنیادی حق"],women:["Women’s Rights","خواتین کے حقوق","زنانیاں دے حق"],harass:["Harassment","ہراسانی","تنگ کرنا (ہراسانی)"],cyber:["Cyber Crimes","سائبر جرائم","سائبر جرم"],fir:["FIR & Police","ایف آئی آر اور پولیس","ایف آئی آر تے پولیس"],family:["Family & Marriage","خاندان اور نکاح","خاندان تے نکاح"],crime:["Crimes & Bail","جرائم اور ضمانت","جرم تے ضمانت"],property:["Property & Tenancy","جائیداد اور کرایہ داری","جائیداد تے کرایہ داری"],labour:["Labour & Wages","مزدور اور اجرت","مزدور تے اجرت"],consumer:["Consumer & Public Offices","صارف اور سرکاری دفاتر","صارف تے سرکاری دفتر"],children:["Children","بچے","بال"],emerg:["Emergency Guide","ہنگامی رہنمائی","ایمرجنسی رہنمائی"]};
+const HELP=[["Police","15"],["Rescue 1122","1122"],["Punjab Women Helpline","1043"],["FIA Cyber Crime","1991"],["Human Rights Ministry","1099"]];
+// All legal content lives here. Order inside each item: [en, ur, pa]. Items marked [verify] must be checked against official bare acts.
+const ISSUES=[
+{id:"fir",cat:"fir",kw:"fir,police,station,complaint,refuse,nahi likh,report,thana,پولیس,تھانہ,درج,رپورٹ,نئیں لکھ",
+t:["Police are not registering my FIR","پولیس میری ایف آئی آر درج نہیں کر رہی","پولیس میری ایف آئی آر نئیں لکھ رہی"],
+law:["Section 154 CrPC: police must record information about a cognizable offence in the station’s book. If they refuse, Section 22-A(6) CrPC lets you apply to the Justice of Peace (Sessions Judge). [verify wording]","دفعہ 154 ضابطۂ فوجداری: قابلِ دست اندازی جرم کی اطلاع پر پولیس کو ایف آئی آر درج کرنا لازم ہے۔ انکار پر دفعہ 22-اے(6) کے تحت جسٹس آف پیس (سیشن جج) کو درخواست دی جا سکتی ہے۔ [verify]","دفعہ 154 ضابطۂ فوجداری: قابلِ دست اندازی جرم دی اطلاع تے پولیس نوں ایف آئی آر لکھنی لازم اے۔ انکار تے دفعہ 22-اے(6) تحت جسٹس آف پیس (سیشن جج) نوں درخواست دتی جا سکدی اے۔ [verify]"],
+steps:[["Go to the police station of the area and give your complaint in writing. Keep a signed copy.","Ask for the free FIR copy. If it is a real offence, the FIR must be recorded.","If refused, send the same complaint to the SHO and the DPO/SP by registered post or email, and call 15.","File an application under Section 22-A(6) CrPC before the Justice of Peace (Sessions Judge) of your district, attaching your complaint.","The court can order the police to register the FIR. You can also complain on the Pakistan Citizen Portal. [verify]"],
+["اپنے علاقے کے تھانے جا کر تحریری درخواست دیں اور دستخط شدہ نقل رکھیں۔","ایف آئی آر کی مفت نقل مانگیں۔ حقیقی جرم ہو تو ایف آئی آر درج ہونا لازم ہے۔","انکار پر وہی درخواست رجسٹرڈ ڈاک یا ای میل سے ایس ایچ او اور ڈی پی او/ایس پی کو بھیجیں اور 15 پر کال کریں۔","اپنی درخواست لگا کر ضلع کے جسٹس آف پیس (سیشن جج) کو دفعہ 22-اے(6) کے تحت درخواست دیں۔","عدالت پولیس کو ایف آئی آر درج کرنے کا حکم دے سکتی ہے۔ آپ پاکستان سٹیزن پورٹل پر بھی شکایت کر سکتے ہیں۔ [verify]"],
+["آپنے علاقے دے تھانے جا کے لکھ کے درخواست دیو تے دستخطی کاپی رکھو۔","ایف آئی آر دی مفت کاپی منگو۔ اصل جرم ہووے تے ایف آئی آر لکھنی لازم اے۔","انکار تے ایہو درخواست رجسٹرڈ ڈاک یا ای میل راہیں ایس ایچ او تے ڈی پی او/ایس پی نوں بھیجو، تے 15 تے فون کرو۔","درخواست نال لا کے ضلع دے جسٹس آف پیس (سیشن جج) نوں دفعہ 22-اے(6) تحت درخواست دیو۔","عدالت پولیس نوں ایف آئی آر لکھن دا حکم دے سکدی اے۔ پاکستان سٹیزن پورٹل تے وی شکایت ہو سکدی اے۔ [verify]"]],
+pun:["Refusing to record a genuine FIR can lead to departmental action against the officer. [verify]","حقیقی ایف آئی آر درج نہ کرنے پر متعلقہ افسر کے خلاف محکمانہ کارروائی ہو سکتی ہے۔ [verify]","اصل ایف آئی آر نہ لکھن تے افسر خلاف محکمانہ کارروائی ہو سکدی اے۔ [verify]"]},
+{id:"cyber",cat:"cyber",kw:"hack,hacked,facebook,instagram,whatsapp,blackmail,photo,photos,fake profile,cyber,online,fraud,morph,ہیک,بلیک میل,تصویر,تصویریں,فیس بک,جعلی",
+t:["Hacking, blackmail or fake profile online","ہیکنگ، بلیک میلنگ یا جعلی پروفائل","ہیکنگ، بلیک میلنگ یا جعلی پروفائل"],
+law:["PECA 2016: s.3 unauthorised access; s.16 misuse of identity; s.20 offences against dignity; s.21 modesty and morphed images; s.24 cyber stalking. [verify – amended in 2025]","پیکا 2016: دفعہ 3 غیر مجاز رسائی؛ 16 شناخت کا غلط استعمال؛ 20 عزت کے خلاف جرائم؛ 21 حیا اور ترمیم شدہ تصاویر؛ 24 سائبر سٹاکنگ۔ [verify]","پیکا 2016: دفعہ 3 غیر مجاز رسائی؛ 16 شناخت دی بدخوری؛ 20 عزت خلاف جرم؛ 21 حیا تے بدلیاں تصویراں؛ 24 سائبر سٹاکنگ۔ [verify]"],
+steps:[["Do not pay the blackmailer and do not delete anything. Take screenshots with date, profile links and phone numbers.","Secure your accounts: change passwords, switch on 2-step login, report the profile to the platform.","Report to the FIA cyber crime wing: call 1991 or file an online complaint. [verify current agency and portal]","The agency checks your complaint, registers an inquiry or FIR, and can trace the accused and block content.","Case goes to the court under PECA. Keep your evidence and follow up with the investigating officer."],
+["بلیک میلر کو رقم نہ دیں اور کچھ ڈیلیٹ نہ کریں۔ تاریخ، پروفائل لنک اور نمبروں کے سکرین شاٹ لیں۔","اکاؤنٹ محفوظ کریں: پاس ورڈ بدلیں، ٹو سٹیپ لاگ اِن آن کریں، پلیٹ فارم پر پروفائل رپورٹ کریں۔","ایف آئی اے سائبر کرائم کو رپورٹ کریں: 1991 پر کال کریں یا آن لائن شکایت دیں۔ [verify]","ادارہ شکایت دیکھ کر انکوائری یا ایف آئی آر درج کرتا ہے اور ملزم کا سراغ اور مواد بلاک کر سکتا ہے۔","مقدمہ پیکا کے تحت عدالت میں جاتا ہے۔ ثبوت سنبھال کر رکھیں اور تفتیشی افسر سے رابطے میں رہیں۔"],
+["بلیک میلر نوں پیسے نہ دیو تے کجھ ڈیلیٹ نہ کرو۔ تاریخ، پروفائل لنک تے نمبراں دے سکرین شاٹ لوو۔","اکاؤنٹ محفوظ کرو: پاس ورڈ بدلو، ٹو سٹیپ لاگ اِن چالو کرو، پلیٹ فارم تے پروفائل رپورٹ کرو۔","ایف آئی اے سائبر کرائم نوں رپورٹ کرو: 1991 تے فون کرو یا آن لائن شکایت دیو۔ [verify]","ادارہ شکایت ویکھ کے انکوائری یا ایف آئی آر لکھدا اے تے ملزم دا کھرا لبھ کے مواد بلاک کر سکدا اے۔","مقدمہ پیکا تحت عدالت وچ جاندا اے۔ ثبوت سانبھ کے رکھو تے تفتیشی افسر نال رابطے وچ رہو۔"]],
+pun:["s.3: up to 3 months or fine up to Rs 50,000. s.16: up to 3 years or fine up to Rs 5 million. s.20: up to 3 years or fine up to Rs 1 million. s.21: up to 5 years or fine up to Rs 5 million (7 years if a minor). s.24: up to 3 years or fine up to Rs 1 million. [verify]","دفعہ 3: تین ماہ تک یا 50 ہزار روپے جرمانہ۔ دفعہ 16: تین سال تک یا 50 لاکھ جرمانہ۔ دفعہ 20: تین سال تک یا 10 لاکھ جرمانہ۔ دفعہ 21: پانچ سال تک یا 50 لاکھ جرمانہ (نابالغ ہو تو سات سال)۔ دفعہ 24: تین سال تک یا 10 لاکھ جرمانہ۔ [verify]","دفعہ 3: تن مہینے تک یا 50 ہزار جرمانہ۔ دفعہ 16: تن سال تک یا 50 لکھ جرمانہ۔ دفعہ 20: تن سال تک یا 10 لکھ جرمانہ۔ دفعہ 21: پنج سال تک یا 50 لکھ جرمانہ (نابالغ ہووے تے ست سال)۔ دفعہ 24: تن سال تک یا 10 لکھ جرمانہ۔ [verify]"]},
+{id:"work",cat:"harass",kw:"boss,office,work,workplace,harass,harassment,tang,job,colleague,ہراساں,ہراسانی,دفتر,باس,تنگ",
+t:["Harassment at my workplace","کام کی جگہ پر ہراسانی","کم دی تھاں تے تنگ کرنا"],
+law:["Protection against Harassment of Women at the Workplace Act 2010: every organisation must have a 3-member Inquiry Committee (at least one woman). Appeal lies to the Ombudsperson. [verify]","خواتین کو کام کی جگہ پر ہراسانی سے تحفظ کا ایکٹ 2010: ہر ادارے میں تین رکنی انکوائری کمیٹی (کم از کم ایک خاتون) لازم ہے۔ اپیل محتسب کے پاس جاتی ہے۔ [verify]","زنانیاں نوں کم دی تھاں تے تنگی توں تحفظ دا ایکٹ 2010: ہر ادارے وچ تن بندیاں دی انکوائری کمیٹی (گھٹ توں گھٹ اک زنانی) لازم اے۔ اپیل محتسب کول جاندی اے۔ [verify]"],
+steps:[["Write down dates, words used, messages and witnesses.","Give a written complaint to the Inquiry Committee or the employer.","The committee must inquire and report within about 30 days. [verify]","If there is no action or you are unhappy, complain to the Ombudsperson within 30 days. [verify]","You can also file a criminal complaint (for example PPC s.509, insulting modesty)."],
+["تاریخیں، الفاظ، پیغامات اور گواہوں کے نام لکھ لیں۔","انکوائری کمیٹی یا آجر کو تحریری شکایت دیں۔","کمیٹی کو تقریباً 30 دن میں انکوائری مکمل کرنا ہوتی ہے۔ [verify]","کارروائی نہ ہو یا اطمینان نہ ہو تو 30 دن میں محتسب کو شکایت دیں۔ [verify]","آپ فوجداری شکایت بھی کر سکتی ہیں (مثلاً تعزیرات پاکستان دفعہ 509)۔"],
+["تاریخاں، لفظ، پیغام تے گواہاں دے ناں لکھ لوو۔","انکوائری کمیٹی یا مالک نوں لکھ کے شکایت دیو۔","کمیٹی نوں لگ بھگ 30 دناں وچ انکوائری پوری کرنی ہوندی اے۔ [verify]","کارروائی نہ ہووے یا تسلی نہ ہووے تے 30 دناں وچ محتسب نوں شکایت دیو۔ [verify]","فوجداری شکایت وی ہو سکدی اے (مثلاً تعزیرات پاکستان دفعہ 509)۔"]],
+pun:["Minor penalties: censure, stopping promotion or increment, fine. Major penalties: demotion, compulsory retirement, removal or dismissal, fine. PPC s.509: up to 3 years or fine up to Rs 500,000, or both. [verify]","معمولی سزائیں: تنبیہ، ترقی یا انکریمنٹ روکنا، جرمانہ۔ بڑی سزائیں: تنزلی، جبری ریٹائرمنٹ، برطرفی، جرمانہ۔ دفعہ 509: تین سال تک قید یا پانچ لاکھ تک جرمانہ یا دونوں۔ [verify]","ہلکیاں سزاواں: تنبیہ، ترقی یا انکریمنٹ روکنا، جرمانہ۔ وڈیاں سزاواں: تنزلی، جبری ریٹائرمنٹ، برطرفی، جرمانہ۔ دفعہ 509: تن سال تک قید یا پنج لکھ تک جرمانہ یا دوویں۔ [verify]"]},
+{id:"dv",cat:"women",kw:"husband,beat,beating,violence,domestic,abuse,mar,maar,in-laws,تشدد,شوہر,مارپیٹ,سسرال,گھریلو",
+t:["Violence or abuse at home","گھریلو تشدد","گھر وچ مارکٹ یا تشدد"],
+law:["Punjab Protection of Women against Violence Act 2016: protection, residence and monetary relief orders through a District Women Protection Officer and the court. Injuries are also offences under the PPC. [verify]","پنجاب تحفظِ خواتین بمقابلہ تشدد ایکٹ 2016: ڈسٹرکٹ ویمن پروٹیکشن آفیسر اور عدالت کے ذریعے تحفظ، رہائش اور مالی امداد کے احکامات۔ زخم پہنچانا تعزیرات پاکستان میں بھی جرم ہے۔ [verify]","پنجاب زنانیاں دے تحفظ دا ایکٹ 2016: ڈسٹرکٹ ویمن پروٹیکشن آفیسر تے عدالت راہیں تحفظ، رہائش تے مالی مدد دے حکم۔ زخمی کرنا تعزیرات پاکستان وچ وی جرم اے۔ [verify]"],
+steps:[["If you are in danger, call 15 or 1122 and move to a safe place.","Get a medical examination and keep the report.","Call the women’s helpline 1043 or go to the District Women Protection Officer or a Violence Against Women Centre. [verify]","An application is sent to the court for a protection, residence or monetary order.","For injuries or threats, also ask for an FIR under the PPC."],
+["خطرہ ہو تو 15 یا 1122 پر کال کریں اور محفوظ جگہ چلی جائیں۔","طبی معائنہ کروائیں اور رپورٹ سنبھال کر رکھیں۔","خواتین ہیلپ لائن 1043 پر کال کریں یا ڈسٹرکٹ ویمن پروٹیکشن آفیسر یا وائلنس اگینسٹ ویمن سنٹر جائیں۔ [verify]","عدالت کو تحفظ، رہائش یا مالی امداد کے حکم کے لیے درخواست بھیجی جاتی ہے۔","زخم یا دھمکی ہو تو تعزیرات پاکستان کے تحت ایف آئی آر بھی کروائیں۔"],
+["خطرہ ہووے تے 15 یا 1122 تے فون کرو تے محفوظ تھاں چلی جاؤ۔","طبی معائنہ کراؤ تے رپورٹ سانبھ کے رکھو۔","زنانیاں دی ہیلپ لائن 1043 تے فون کرو یا ڈسٹرکٹ ویمن پروٹیکشن آفیسر یا وائلنس اگینسٹ ویمن سنٹر جاؤ۔ [verify]","عدالت نوں تحفظ، رہائش یا مالی مدد دے حکم لئی درخواست بھیجی جاندی اے۔","زخم یا دھمکی ہووے تے تعزیرات پاکستان تحت ایف آئی آر وی کرواؤ۔"]],
+pun:["Violating a court protection order can lead to imprisonment and fine under the Act; hurt and assault carry separate PPC punishments. [verify exact terms]","عدالتی حکم کی خلاف ورزی پر ایکٹ کے تحت قید اور جرمانہ ہو سکتا ہے۔ ضرب اور حملے کی الگ سزائیں تعزیرات پاکستان میں ہیں۔ [verify]","عدالتی حکم دی خلاف ورزی تے ایکٹ تحت قید تے جرمانہ ہو سکدا اے۔ مارکٹ دیاں وکھریاں سزاواں تعزیرات پاکستان وچ نیں۔ [verify]"]},
+{id:"rights",cat:"rights",kw:"right,rights,arrest,arrested,detained,illegal,article,court,writ,حق,حقوق,گرفتار,غیر قانونی,رٹ",
+t:["My fundamental right was violated or I was arrested","میرے بنیادی حق کی خلاف ورزی ہوئی یا گرفتاری ہوئی","میرے بنیادی حق دی خلاف ورزی ہوئی یا گرفتاری ہوئی"],
+law:["Constitution of Pakistan: Article 10 (safeguards on arrest: told the reasons, lawyer of choice, before a magistrate within 24 hours); Article 199 (writ before the High Court); Article 184(3) (Supreme Court, public importance). [verify wording]","آئینِ پاکستان: آرٹیکل 10 (گرفتاری پر تحفظ: وجہ بتانا، مرضی کا وکیل، 24 گھنٹے میں مجسٹریٹ کے سامنے پیشی)؛ آرٹیکل 199 (ہائی کورٹ میں رٹ)؛ آرٹیکل 184(3) (سپریم کورٹ، عوامی اہمیت)۔ [verify]","آئینِ پاکستان: آرٹیکل 10 (گرفتاری تے تحفظ: وجہ دسنی، مرضی دا وکیل، 24 گھنٹیاں وچ مجسٹریٹ اگے پیشی)؛ آرٹیکل 199 (ہائی کورٹ وچ رٹ)؛ آرٹیکل 184(3) (سپریم کورٹ، عوامی اہمیت)۔ [verify]"],
+steps:[["Ask for the reason of arrest, ask for a lawyer and tell your family.","Police must produce you before a magistrate within 24 hours (travel time excluded). [verify]","If held longer, your lawyer files a habeas corpus writ in the High Court under Article 199.","For other rights, first use the departmental remedy or appeal, then file a writ petition with an affidavit and documents.","For matters of public importance, a petition can go to the Supreme Court under Article 184(3)."],
+["گرفتاری کی وجہ پوچھیں، وکیل مانگیں اور گھر والوں کو بتائیں۔","پولیس کو 24 گھنٹے کے اندر (سفر کا وقت چھوڑ کر) مجسٹریٹ کے سامنے پیش کرنا لازم ہے۔ [verify]","زیادہ دیر رکھا جائے تو وکیل آرٹیکل 199 کے تحت ہائی کورٹ میں حبسِ بے جا کی رٹ دائر کرتا ہے۔","دوسرے حقوق کے لیے پہلے محکمانہ راستہ یا اپیل آزمائیں، پھر حلف نامے اور دستاویزات کے ساتھ رٹ دائر کریں۔","عوامی اہمیت کے معاملے میں آرٹیکل 184(3) کے تحت سپریم کورٹ میں درخواست جا سکتی ہے۔"],
+["گرفتاری دی وجہ پچھو، وکیل منگو تے گھر والیاں نوں دسو۔","پولیس نوں 24 گھنٹیاں اندر (سفر دا ویلا چھڈ کے) مجسٹریٹ اگے پیش کرنا لازم اے۔ [verify]","ودھ دیر رکھیا جاوے تے وکیل آرٹیکل 199 تحت ہائی کورٹ وچ حبسِ بے جا دی رٹ پاندا اے۔","ہور حقاں لئی پہلے محکمانہ راہ یا اپیل ورتو، فیر حلف نامے تے کاغذاں نال رٹ پاؤ۔","عوامی اہمیت دے معاملے وچ آرٹیکل 184(3) تحت سپریم کورٹ وچ درخواست جا سکدی اے۔"]],
+pun:["A writ is a remedy, not a punishment: the court can order release, stop illegal action or direct the authority to act. Officials who act illegally can face action. [verify]","رٹ ایک علاج ہے، سزا نہیں: عدالت رہائی، غیر قانونی کارروائی روکنے یا ادارے کو کام کرنے کا حکم دے سکتی ہے۔ [verify]","رٹ اک علاج اے، سزا نئیں: عدالت رہائی دا حکم دے سکدی اے، غیر قانونی کارروائی روک سکدی اے۔ [verify]"]}
+];
+// Added issues: English first (Urdu/Punjabi fall back to English until translated). Format: X(id,cat,keywords,title,law,"step|step|step",punishment)
+const X=(id,cat,kw,t,law,st,pun)=>({id,cat,kw,t:[t],law:[law],steps:[st.split("|")],pun:[pun]});
+ISSUES.push(
+X("khula","family","divorce,khula,talaq,talak,separation,husband,wife,خلع,طلاق,علیحدگی","Divorce, talaq or khula","Muslim Family Laws Ordinance 1961 s.7 (talaq: written notice to the Union Council Chairman and the wife; takes effect after 90 days). Dissolution of Muslim Marriages Act 1939 s.2 (grounds for a wife). Khula is decreed by the Family Court under the West Pakistan Family Courts Act 1964. [verify]","Husband: give talaq in writing and send notice to the Chairman and wife|Wife: file a suit for khula or dissolution in the Family Court of the area where she lives|Court first tries reconciliation, then decides (khula may require returning dower) [verify]|Collect the decree and register it with the Union Council/NADRA|Claim dower, iddat maintenance and child custody in the same or a separate suit","Husband who gives talaq without notice under s.7: up to 1 year simple imprisonment or fine up to Rs 5,000, or both. [verify]"),
+X("maint","family","maintenance,dowry,jahez,dower,haq mehr,expenses,نان نفقہ,جہیز,حق مہر,خرچہ","Maintenance, dower (haq mehr) and dowry articles","Muslim Family Laws Ordinance 1961 s.9 (husband must maintain wife); West Pakistan Family Courts Act 1964 s.5 and Schedule (dower, dowry, maintenance of wife and children, custody); Dowry and Bridal Gifts (Restriction) Act 1976 (dowry items belong to the bride). [verify]","Collect the Nikahnama and a list of dowry items|Send a legal notice to the husband|File a suit in the Family Court and ask for interim maintenance|Attach proof of income and expenses|If he does not pay, ask the court for execution: salary deduction, attachment of property or detention [verify]","Not a criminal case by default: the court orders payment and can enforce it through attachment or detention. [verify]"),
+X("custody","family","custody,child,children,guardian,hizanat,kidnap child,بچے,حوالگی,کسٹڈی","Custody of children and meeting rights","Guardians and Wards Act 1890 (ss.7, 17, 25) and Family Courts Act 1964 s.5: the welfare of the child is the main test. Father stays natural guardian; mother normally keeps young children. Habeas corpus for recovery of a child: s.491 CrPC. [verify]","File an application for custody or guardianship in the Family Court where the child lives|Ask for interim custody and fixed meeting days|Bring school, medical and income records|If the child is taken away illegally, apply to the High Court under s.491 CrPC [verify]","Court orders custody and meetings; a parent who defies orders can face contempt action. [verify]"),
+X("inherit","women","inheritance,property share,wirasat,virasat,sister,daughter,widow,heir,وراثت,حصہ,بہن,بیٹی,بیوہ","Denied inheritance share","Islamic law of succession as applied in Pakistan; Muslim Family Laws Ordinance 1961 s.4 (orphan grandchildren); PPC s.498-A (depriving a woman of inheritance by deceit or illegal means); Punjab Enforcement of Women’s Property Rights Act 2021. [verify]","Get the death certificate and Family Registration Certificate (NADRA)|Apply for inheritance mutation at the revenue office, or a succession certificate under the Succession Act 1925|If you are refused, complain under the Women’s Property Rights Act and file a civil suit for declaration and partition|File an FIR under s.498-A PPC if you were cheated or forced to give up your share","PPC 498-A: imprisonment 5 to 10 years and fine up to Rs 1 million. [verify]"),
+X("forced","women","forced marriage,vani,swara,honour,honor killing,quran marriage,زبردستی شادی,ونی,سوارہ,غیرت","Forced marriage, vani/swara, marriage with the Quran, honour crimes","PPC 498-B (forced marriage), 498-C (marriage with the Holy Quran), 310-A (giving a woman in badl-i-sulh/vani), 302 (qatl-i-amd); Criminal Law (Amendment)(Offences in the name or pretext of Honour) Act 2016. [verify]","If in danger, call 15 or 1043 immediately|Report at the police station and get an FIR (these offences are cognizable)|Ask for medical examination and a protection or shelter (Dar-ul-Aman)|Court trial; in honour killing the heirs cannot simply pardon the killer [verify]","498-B and 498-C: 3 to 7 years and fine up to Rs 500,000. 310-A: 3 to 10 years. Honour killing: life imprisonment at least, or death. [verify]"),
+X("rape","women","rape,sexual assault,sexual abuse,acid,molest,زیادتی,تیزاب,جنسی","Rape, sexual violence and acid attack","PPC ss.375-376 (rape); Anti-Rape (Investigation and Trial) Act 2021 (special courts, anti-rape crisis cells, medical examination only with consent, victim’s identity protected); PPC ss.336-A/336-B (acid crime). [verify]","Go to a safe place and call 15 or 1122; do not wash and keep clothes|Medico-legal examination at a government hospital (with consent; no humiliating tests)|FIR at the police station or through the crisis cell; statement before a magistrate (s.164 CrPC)|Trial in a special court with identity protection; ask for a government lawyer [verify]","Rape: death or 10 to 25 years and fine; gang rape: death or life. Acid crime: life or at least 14 years and fine of at least Rs 1 million. [verify]"),
+X("street","harass","stalking,street harassment,eve teasing,following me,touch,threat,راستے میں تنگ,پیچھا,چھیڑ,دھمکی","Harassment, stalking or threats in public","PPC s.509 (insulting modesty), s.354 (assault to outrage modesty), s.354-A (stripping a woman), s.506 (criminal intimidation); PECA s.24 for online stalking. [verify]","Move to a safe place and call 15 (or use the Punjab women safety app) [verify]|Note the place, time, vehicle number and witnesses|Report and ask for an FIR|Keep photos, messages and call records as evidence","s.509: up to 3 years or fine up to Rs 500,000, or both. s.354: imprisonment and fine. s.354-A: death or life imprisonment. s.506: up to 2 years (7 years if threat of death). [verify]"),
+X("efraud","cyber","online fraud,jazzcash,easypaisa,bank,atm,otp,scam,money stolen,account,ٹھگی,فراڈ,بینک,رقم","Online fraud, bank or wallet scam","PECA 2016 s.13 (electronic forgery), s.14 (electronic fraud), s.16 (misuse of identity). Banking complaints: bank, then State Bank and Banking Mohtasib. [verify]","Call the bank or wallet helpline at once to block the account or card|Screenshot messages, numbers and transaction IDs|Report to FIA cyber crime (1991) [verify]|If the bank does not help, complain to the Banking Mohtasib|Report the SIM or number to PTA","s.13: up to 3 years or fine up to Rs 250,000. s.14: up to 2 years or fine up to Rs 10 million, or both. [verify]"),
+X("bail","fir","bail,zamanat,arrest,arrested,pre-arrest,false case,ضمانت,گرفتاری,جھوٹا مقدمہ","Bail and pre-arrest bail","CrPC s.496 (bailable offence: bail is a right), s.497 (non-bailable: court decides), s.498 (pre-arrest bail from Sessions Court or High Court), s.497(5) (cancellation). [verify]","Ask the police whether the offence is bailable|A lawyer applies to the Magistrate, Sessions Court or High Court|Fear of a false arrest: apply for pre-arrest bail (s.498) before arrest|Furnish surety and personal bonds and obey all conditions|Attend every hearing or the bail can be cancelled","Bail is not a punishment. Missing hearings can cancel bail and forfeit the bond. [verify]"),
+X("torture","rights","police torture,custody,lockup,beaten by police,illegal detention,تشدد,حوالات,پولیس تشدد","Torture or abuse in police custody","Constitution Articles 9, 10, 14 (life, safeguards on arrest, dignity); Torture and Custodial Death (Prevention and Punishment) Act 2022; PPC provisions on hurt. [verify]","Ask the Magistrate for a medical examination at the first hearing|Complain in writing to the SP/DPO and the Sessions Judge|Call the Human Rights helpline 1099 [verify]|Lawyer files an FIR or a writ petition under Article 199","Torture: 5 to 10 years and fine; custodial death or rape: life or long imprisonment. [verify]"),
+X("theft","crime","theft,robbery,snatching,mobile snatch,dacoity,burglary,چوری,ڈکیتی,موبائل چھینا","Theft, robbery or mobile snatching","PPC s.379 (theft), s.392 (robbery), s.395 (dacoity). [verify]","Call 15 and report immediately|Lodge an FIR with item list and value|Block the SIM and the phone IMEI through PTA [verify]|Follow up with the investigating officer","s.379: up to 3 years or fine, or both. s.392: up to 10 years and fine. Dacoity: up to life imprisonment. [verify]"),
+X("hurt","crime","murder,qatl,hurt,injury,beating,fight,قتل,زخمی,مارپیٹ,دیت","Murder or physical injury","PPC s.302 (qatl-i-amd), s.337 and onwards (hurt), Qisas and Diyat provisions. [verify]","Call 15 or 1122; get the injured to hospital|Medico-legal certificate or post-mortem|FIR under s.154 CrPC|Police investigate and file the challan; trial in the Sessions Court|Some offences can be settled by compromise or diyat with court approval","s.302(b): death or life imprisonment, plus compensation to heirs. Hurt: punishment and arsh/daman depend on the injury. [verify]"),
+X("cheque","crime","cheque,check bounce,dishonour,489f,چیک,باؤنس","Dishonoured cheque","PPC s.489-F (dishonestly issuing a cheque); Negotiable Instruments Act 1881. [verify]","Keep the cheque and the bank’s return memo|Send a legal notice to the payer|Apply for an FIR at the police station or file a civil recovery suit|Case can end by settlement with the drawer","s.489-F: up to 3 years, fine, or both. [verify]"),
+X("possess","property","qabza,illegal possession,land grab,plot,dispossession,قبضہ,ناجائز قبضہ,زمین","Illegal possession of land or house","Illegal Dispossession Act 2005 (complaint to the Sessions Court against dispossession); Specific Relief Act 1877 ss.8-9 (suit for possession); PPC trespass provisions. [verify that the 2005 Act is still in force]","Collect registry, fard, mutation and photos|Apply to the Sessions Court under the Illegal Dispossession Act [verify]|Or file a civil suit for possession and injunction|Ask for a stay order and a hearing date","Illegal Dispossession Act: imprisonment 1 to 3 years and fine, plus restoration of possession. [verify]"),
+X("tenant","property","tenant,landlord,rent,eviction,kiraya,kirayedar,کرایہ,دکان,بے دخلی","Tenant and landlord dispute","Punjab Rented Premises Act 2009: written tenancy agreement, Rent Tribunal, eviction only on legal grounds and by court order. [verify]","Keep the agreement and rent receipts|Send a written notice to the other side|File an application before the Rent Tribunal|Never lock out or force out a tenant without an order","Mostly civil: eviction, fair rent or arrears are decided by the Rent Tribunal. [verify]"),
+X("wages","labour","salary,wages,fired,terminated,job,employer,not paid,تنخواہ,نوکری,برطرف,اجرت","Unpaid wages or wrongful dismissal","Payment of Wages Act 1936; Punjab Industrial Relations Act 2010 (grievance, Labour Court/NIRC); minimum wage notification; EOBI and PESSI benefits. [verify]","Collect appointment letter, pay slips and bank statements|Send a written grievance to the employer within 90 days [verify]|If no reply (about 15 days), approach the Labour Court|Also complain to the Labour Department for minimum wage and social security","Employer can be ordered to pay arrears, reinstate the worker and pay compensation; penalties under the Acts. [verify]"),
+X("consumer","consumer","consumer,defective,refund,warranty,overcharging,fake product,صارف,ناقص,رقم واپسی","Defective goods or poor service","Punjab Consumer Protection Act 2005: Consumer Court, replacement, refund and damages. [verify]","Keep the bill, warranty and photos|Send a written notice to the seller or company|File a complaint before the Consumer Court of your district [verify time limit]|Attend hearings and present proof","Replacement, refund, damages and fine on the seller. [verify]"),
+X("child","children","child abuse,child,kidnap,minor,child marriage,bachay,بچے,بچہ,زیادتی,اغوا","Child abuse, kidnapping or child marriage","PPC ss.377-A/377-B (sexual abuse of a child), s.364-A (kidnapping a child under 14); Child Marriage Restraint Act 1929 as amended; Punjab Destitute and Neglected Children Act 2004. [verify]","Take the child to safety and call 15 or the Child Protection helpline 1121 [verify]|Medical examination at a government hospital|Report and get an FIR|Child-friendly court procedure and counselling","377-B: roughly 7 to 14 years and fine. 364-A: up to death or long imprisonment. Child marriage: imprisonment and fine on the adult spouse and organisers. [verify]"),
+X("ombud","consumer","government office,delay,corruption,bribe,rti,information,mohtasib,ombudsman,رشوت,سرکاری,معلومات,محتسب","Government office delay, bribe or refusing information","Punjab Transparency and Right to Information Act 2013; Punjab Office of the Ombudsman Act 1997 (maladministration); Article 199 writ against illegal public action. [verify]","Make a written request to the office and keep the receipt|For information: appeal to the Punjab Information Commission if there is no reply in time [verify]|For maladministration: complain free of cost to the Ombudsman (Mohtasib)|If the order is illegal, a lawyer files a writ petition in the High Court","Officers who hide information or abuse power can be fined or face departmental action. [verify]")
+);
+let lang="en";const I=l=>({en:0,ur:1,pa:2}[l]);const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function ui(){
+ document.documentElement.lang=lang==="en"?"en":lang;document.body.dir=lang==="en"?"ltr":"rtl";
+ document.querySelectorAll("[data-i]").forEach(e=>e.textContent=T[lang][e.dataset.i]);
+ document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=T[lang][e.dataset.ph]);
+ $("#sw").innerHTML=[["en","English"],["ur","اردو"],["pa","پنجابی"]].map(([k,n])=>`<button class="${k===lang?"on":""}" data-l="${k}">${n}</button>`).join("");
+ $("#cats").innerHTML=Object.entries(CATS).map(([k,v])=>{const n=ISSUES.filter(i=>i.cat===k).length;return `<button class="card cat" data-c="${k}">${esc(v[I(lang)])}<small>${k==="emerg"?T[lang].hel:n?"":T[lang].soon}</small></button>`}).join("");
+ $("#em").innerHTML=`<b>${T[lang].hel}</b>`+HELP.map(h=>`<a href="tel:${h[1]}"><span>${h[0]}</span><span>${h[1]}</span></a>`).join("")+`<small>[verify]</small>`;
+ if(last)show(last);
+}
+let last=null;
+function show(list){last=list;const L=T[lang],k=I(lang);
+ $("#res").innerHTML=list.length?list.map(i=>`<article class="card issue"><h3>${esc(i.t[k]||i.t[0])}</h3>
+ <details open><summary>${L.law}</summary><p>${esc(i.law[k]||i.law[0])}</p></details>
+ <details open><summary>${L.steps}</summary><div class="pg"><i></i></div><ul class="st">${(i.steps[k]||i.steps[0]).map(s=>`<li><input type="checkbox" aria-label="${L.done}"><span>${esc(s)}</span></li>`).join("")}</ul></details>
+ <details open><summary>${L.pun}</summary><p>${esc(i.pun[k]||i.pun[0])}</p></details></article>`).join(""):`<p class="card">${L.none}</p>`;}
+function search(){const q=$("#q").value.toLowerCase().trim();if(!q)return;
+ const sc=ISSUES.map(i=>({i,s:i.kw.split(",").filter(w=>w&&q.includes(w.trim())).length+i.t.filter(t=>q.includes(t.toLowerCase())).length*3})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,3).map(x=>x.i);
+ show(sc);$("#res").scrollIntoView({behavior:"smooth"});}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button,a");if(!b)return;
+ if(b.dataset.l){lang=b.dataset.l;ui()}
+ else if(b.dataset.c){if(b.dataset.c==="emerg"){$("#em").style.display="block"}else{show(ISSUES.filter(i=>i.cat===b.dataset.c));$("#res").scrollIntoView({behavior:"smooth"})}}
+ else if(b.id==="go")search();
+ else if(b.id==="fab"||b.id==="eb"){e.preventDefault();const m=$("#em");m.style.display=m.style.display==="block"?"none":"block"}
+ else if(b.id==="th"){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark"}
+});
+document.addEventListener("change",e=>{const ul=e.target.closest(".st");if(!ul)return;e.target.closest("li").classList.toggle("d",e.target.checked);const a=ul.querySelectorAll("input");ul.parentElement.querySelector(".pg i").style.width=100*ul.querySelectorAll("input:checked").length/a.length+"%"});
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter")search()});
+ui();
+// 3D scales of justice
+(function(){if(!window.THREE)return;try{
+const c=$("#cv"),R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true}),S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);C.position.set(0,.5,11);
+S.add(new THREE.AmbientLight(0xffffff,.6));const L=new THREE.PointLight(0xffe9a8,1.4);L.position.set(5,6,8);S.add(L);
+const gold=new THREE.MeshStandardMaterial({color:0xd4af37,metalness:.85,roughness:.25}),grn=new THREE.MeshStandardMaterial({color:0x0f8a54,metalness:.3,roughness:.5});
+const G=new THREE.Group(),add=(geo,m,x,y,z,p)=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);(p||G).add(o);return o};
+add(new THREE.CylinderGeometry(.14,.14,4.2,24),gold,0,0,0);add(new THREE.CylinderGeometry(1.1,1.4,.35,32),gold,0,-2.2,0);add(new THREE.SphereGeometry(.28,24,16),gold,0,2.2,0);
+const beam=add(new THREE.BoxGeometry(4.2,.14,.14),gold,0,2,0);
+const pan=x=>{const p=new THREE.Group();add(new THREE.CylinderGeometry(.95,.7,.12,32),gold,0,0,0,p);[-.6,.6].forEach(s=>add(new THREE.CylinderGeometry(.02,.02,1.2,6),gold,s*.7,.6,0,p));p.position.x=x;G.add(p);return p};
+const pl=pan(-2),pr=pan(2);
+const book=new THREE.Group();add(new THREE.BoxGeometry(1.5,.3,1.1),grn,0,0,0,book);add(new THREE.BoxGeometry(1.4,.22,1),new THREE.MeshStandardMaterial({color:0xf5efd8}),.05,0,0,book);S.add(book);
+G.add(new THREE.Group());S.add(G);
+const N=220,pos=new Float32Array(N*3);for(let i=0;i<N*3;i++)pos[i]=(Math.random()-.5)*16;
+const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pos,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xf0d27a,size:.05,transparent:true,opacity:.8}));S.add(pts);
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function fit(){const h=c.parentElement,w=h.clientWidth,hh=h.clientHeight;R.setSize(w,hh,false);R.setPixelRatio(Math.min(devicePixelRatio,2));C.aspect=w/hh;C.updateProjectionMatrix();
+ if(w>700){G.position.set(3.4,-.3,0);G.scale.setScalar(.9);book.position.set(-1.2,-2.6,2)}else{G.position.set(0,2.6,0);G.scale.setScalar(.5);book.position.set(0,.8,1);}}
+fit();addEventListener("resize",fit);
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;let t=0;
+(function loop(){t+=.016;const a=Math.sin(t*.9)*.18;beam.rotation.z=a;pl.position.y=2+1.9*Math.sin(a)-1.1;pr.position.y=2-1.9*Math.sin(a)-1.1;
+ if(!calm){G.rotation.y=t*.5+mx*.8;G.rotation.x=my*.2;book.rotation.y=-t*.6;book.position.y+=Math.sin(t*2)*.002;pts.rotation.y=t*.03}
+ R.render(S,C);requestAnimationFrame(loop)})();
+}catch(e){}})();
+</script>
+</body>
+</html>
